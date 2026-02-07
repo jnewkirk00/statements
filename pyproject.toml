@@ -1,0 +1,21 @@
+[tool.poetry]
+name = "statements"
+version = "0.1.0"
+description = ""
+authors = ["jason <jason.s.newkirk@gmail.com>"]
+readme = "README.md"
+packages = [{include = "statements", from = "src"}]
+
+[tool.poetry.dependencies]
+python = ">=3.8,<4.0"
+pandas = ">=2.0.0"
+click = ">=8.0.0"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "pytest (<7.0)"
+]
